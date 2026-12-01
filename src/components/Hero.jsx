@@ -42,7 +42,7 @@ export default function Hero() {
           <motion.div variants={item} className="mt-7 flex flex-wrap items-center gap-3">
             <a href="#projects" className="btn-primary">Explore My Projects</a>
             <a href="#contact" className="btn-outline">Contact Me</a>
-            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="btn-outline"><FileText size={15}/>Resume</a>
+            <a href={`${import.meta.env.BASE_URL}resume.pdf`} target="_blank" rel="noopener noreferrer" className="btn-outline"><FileText size={15}/>Resume</a>
           </motion.div>
           <motion.div variants={item} className="mt-6 flex gap-4 text-navy">
             <a href={links.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" className="transition hover:-translate-y-0.5"><Github/></a>
